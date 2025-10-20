@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Zetta:wght@100..900&family=Story+Script&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Zetta:wght@100..900&family=Sansita+Swashed:wght@300..900&family=Story+Script&display=swap");
+
+@import "tailwindcss";
+
+* {
+  font-family: Lexend;
+}
+
+.font-santa {
+  font-family: Story + Script !important ;
+}
+
+.font-lexend {
+  font-family: Story + Script !important;
+}
+/* all page the same color */
+html,
+body {
+  background-color: #12372a;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
